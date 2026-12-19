@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BSCS 2025–2029 Study Material</title>
+<link rel="icon" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-view="details">
+<a class="skip" href="#list">Skip to files</a>
+<div class="app">
+  <aside class="nav">
+    <div class="brand"><img class="logo" src="assets/img/logo.svg" alt=""><div class="bt"><b>BSCS&nbsp;›&nbsp;2025&nbsp;–&nbsp;2029</b><span>Aspire College, Vehari</span></div></div>
+    <div class="treewrap">
+      <nav id="quick" aria-label="Quick access"></nav>
+      <h2 class="sh">Folders</h2>
+      <ul id="tree" class="tree" role="tree" aria-label="Folders"></ul>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="bar">
+      <button id="back" class="iconbtn" type="button" aria-label="Back"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+      <button id="fwd" class="iconbtn" type="button" aria-label="Forward"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <button id="up" class="iconbtn" type="button" aria-label="Up one folder"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 19V6M6 12l6-6 6 6"/></svg></button>
+      <nav id="addr" class="addr" aria-label="Location"></nav>
+      <input id="q" type="search" placeholder="Search the drive" aria-label="Search the drive">
+      <button id="theme" class="iconbtn" type="button" aria-label="Switch theme" title="Switch theme"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="miter" aria-hidden="true"><g class="i-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></g><path class="i-moon" d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button>
+    </header>
+    <div class="cmd">
+      <button id="vd" class="pill" type="button" aria-pressed="true">Details</button>
+      <button id="vi" class="pill" type="button" aria-pressed="false">Icons</button>
+      <span class="grow"></span>
+      <span id="sel" hidden><span id="nsel" class="mt"></span></span>
+      <button id="more" class="iconbtn" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="More actions"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg></button>
+    </div>
+    <div class="scroll">
+      <section id="hero" class="hero" aria-label="Welcome"><div><h2>All our study material, open 24/7</h2><p class="mt">BS Computer Science · Aspire Group of Colleges, Vehari Campus · GCUF</p><a class="btn hb" href="#list">Browse semesters</a></div><svg viewBox="404 62 196 162" role="img" aria-label="Stack of blocks with stars"><ellipse cx="500" cy="152" rx="96" ry="34" fill="none" stroke="var(--line)"/><polygon points="500,122 560,152 500,182 440,152" fill="#5A5A5A"/><polygon points="440,152 500,182 500,200 440,170" fill="#333"/><polygon points="500,182 560,152 560,170 500,200" fill="#444"/><polygon points="500,112 548,136 500,160 452,136" fill="#6E6E6E"/><polygon points="452,136 500,160 500,176 452,152" fill="#3A3A3A"/><polygon points="500,160 548,136 548,152 500,176" fill="#4C4C4C"/><polygon points="500,106 536,124 500,142 464,124" fill="var(--acc)"/><polygon points="464,124 500,142 500,154 464,136" fill="#8C8C8C"/><polygon points="500,142 536,124 536,136 500,154" fill="#AFAFAF"/><g fill="var(--g2)"><path d="M420 84L421.5 88.5L426 90L421.5 91.5L420 96L418.5 91.5L414 90L418.5 88.5Z"/><path d="M590 106L591.5 110.5L596 112L591.5 113.5L590 118L588.5 113.5L584 112L588.5 110.5Z"/><path d="M565 68L566 71L569 72L566 73L565 76L564 73L561 72L564 71Z"/><path d="M425 191L426 194L429 195L426 196L425 199L424 196L421 195L424 194Z"/></g></svg></section>
+      <div class="table">
+        <div class="tr th" id="head"><input type="checkbox" id="all" aria-label="Select all files shown"><button class="sortb" data-k="name" type="button">Name</button><button class="sortb c-date" data-k="added" type="button">Date added</button><button class="sortb c-type" data-k="type" type="button">Type</button><button class="sortb c-size" data-k="size" type="button">Size</button><span></span></div>
+        <ul id="list" class="list"></ul>
+      </div>
+      <p id="empty" class="empty" hidden>This folder is empty. Files appear here once they are uploaded.</p>
+    </div>
+    <footer class="status"><span id="count"></span><span id="dl" role="status"></span><span id="selinfo"></span></footer>
+  </main>
+  <aside class="rail"><h2>Details</h2><div id="detail" aria-live="polite"></div></aside>
+</div>
+<div id="menu" class="menu" role="menu" aria-label="Actions" tabindex="-1" hidden></div>
+<div id="viewer" class="viewer" role="dialog" aria-modal="true" aria-labelledby="vtitle" hidden>
+  <div class="vbar"><b id="vtitle"></b><span class="vtools">
+    <button id="vout" class="iconbtn" type="button" aria-label="Zoom out"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14"/></svg></button><span id="vz" class="mt">100%</span>
+    <button id="vin" class="iconbtn" type="button" aria-label="Zoom in"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+    <a id="vdl" class="iconbtn" download aria-label="Download file"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></a>
+    <button id="vclose" class="iconbtn" type="button" aria-label="Close viewer"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></span></div>
+  <div id="vbody" class="vbody"></div>
+</div>
+<script src="assets/js/app.js" type="module"></script>
+</body>
+</html>

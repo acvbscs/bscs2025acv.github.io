@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Semester 1",
+    "base": "./drive/semester-1/"
+  },
+  {
+    "label": "Semester 2",
+    "base": "./drive/semester-2/"
+  },
+  {
+    "label": "Semester 3",
+    "base": "./drive/semester-3/"
+  },
+  {
+    "label": "Semester 4",
+    "base": "./drive/semester-4/"
+  },
+  {
+    "label": "Semester 5",
+    "base": "./drive/semester-5/"
+  },
+  {
+    "label": "Semester 6",
+    "base": "./drive/semester-6/"
+  },
+  {
+    "label": "Semester 7",
+    "base": "./drive/semester-7/"
+  },
+  {
+    "label": "Semester 8",
+    "base": "./drive/semester-8/"
+  },
+  {
+    "label": "Archive",
+    "base": "./drive/archive/"
+  }
+]
